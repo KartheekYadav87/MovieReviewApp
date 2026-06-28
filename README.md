@@ -135,6 +135,7 @@ The application retrieves movie details such as:
 - Responsive UI improvements
 - User profiles
 - Favorites/Watchlist
+- Review Ananlysis with AI agents
 
 ## 👨‍💻 Author
 
